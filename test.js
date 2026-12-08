@@ -10,3 +10,4 @@ const completeCount = document.querySelector("#complete-count")
 console.log("Good morning");
 console.log("Good night");
 console.log("Good evening");
+console.log("Good afternoon");
